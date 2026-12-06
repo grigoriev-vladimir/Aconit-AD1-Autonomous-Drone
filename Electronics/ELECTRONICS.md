@@ -1,7 +1,7 @@
 # Electronics – Aconit AD-1
 
 <p align="center">
-<img width="1026" height="967" alt="boards_together" src="https://github.com/user-attachments/assets/31dc561e-8582-4bdb-9445-1626b5e32d48" />
+<img src="https://github.com/user-attachments/assets/31dc561e-8582-4bdb-9445-1626b5e32d48" alt="Both boards side by side" width="400">
 </p>
 <p align="center"><i>Power distribution board and flight controller side by side.</i></p>
 
@@ -35,7 +35,7 @@ Separating power and control on two boards was a deliberate design choice:
 
 Board after soldering:
 
-<img src="https://github.com/user-attachments/assets/bbc511f5-45f0-4032-814e-28795b18c943" alt="PDB top view" width="450">
+<img width="818" height="1017" alt="pdb_top" src="https://github.com/user-attachments/assets/49e93b18-4c87-483d-9478-3daef32b1383" />
 
 Designed in KiCad, manufactured and soldered in-house. All output rails were verified.
 The PDB is the only board tested under full load so far: ~70 A under 24 V for 3 minutes.
@@ -49,7 +49,7 @@ and there is no risk of burning the board. The wire is almost 1 cm thick.
 
 Thermal imaging of the board under full load:
 
-<img src="https://github.com/user-attachments/assets/ed0127ba-dd81-48a8-943d-173edd094435" alt="Thermal imaging of the PDB under full load" width="450">
+<img src="https://github.com/user-attachments/assets/49e93b18-4c87-483d-9478-3daef32b1383" alt="PDB top view" width="330">
 
 The board reached **50 °C** after 3 minutes at ~70 A, which stays within
 the safe operating range of its components.
