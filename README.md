@@ -1,25 +1,26 @@
-# Aconit AD-1 – Autonomous Flying-Wing Interceptor Drone
+# Aconit AD-1 – Autonomous Flying-Wing Drone
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/56a29e9d-9187-46d5-bf79-1e52fbd4dcd0" alt="Aconit AD-1" width="700">
 </p>
 <p align="center"><i>Airframe during assembly – printed sections currently being bonded.</i></p>
 
-Aconit AD-1 is an autonomous flying-wing drone designed to detect and intercept other drones.
+Aconit AD-1 is an autonomous flying-wing drone able to fly to a set of GPS waypoints
+by generating its own trajectory between them.
 It is developed as a fourth-year engineering project at Polytech Nice Sophia (Robotics and Autonomous Systems),
-and covers the full development cycle: airframe design, electronics, flight control and embedded vision.
+and covers the full development cycle: airframe design, electronics, flight control and autonomous guidance.
 
 ## Purpose
 
-The growing use of small drones raises new security challenges for airports, public events and sensitive sites.
-This project explores a low-cost interception approach: a fast, fixed-wing platform able to detect a target drone
-with its onboard camera and guide itself towards it autonomously.
+The goal of this project is to build a fast, low-cost fixed-wing platform capable of fully autonomous flight:
+given a mission defined by GPS waypoints, the onboard computer computes a smooth 3D trajectory
+and the drone follows it without any manual piloting.
 
 ## Key Figure
 
 | Parameter | Value |
 |---|---|
-| Maximum interception speed | approx. 150–160 km/h (design estimate, not yet flight-tested) |
+| Maximum speed | approx. 150–160 km/h (design estimate, not yet flight-tested) |
 
 ## System Overview
 
@@ -29,7 +30,7 @@ with its onboard camera and guide itself towards it autonomously.
 | Power electronics | Custom power distribution board designed in KiCad |
 | Flight controller | ESP32-S3 based board with inertial measurement unit, barometer and radio link |
 | Flight control | In-house control laws: PID controllers and control-surface mixing matrices, without an off-the-shelf autopilot |
-| Embedded vision | Real-time target detection with YOLO on an RDK X5 board, integrated with ROS 2 |
+| Autonomous guidance | Mission planning from GPS waypoints, 3D trajectory generation (Bézier curves in the NED frame) and L1 guidance, running on an RDK X5 onboard computer with ROS 2 |
 
 ## Project Status
 
@@ -38,16 +39,14 @@ with its onboard camera and guide itself towards it autonomously.
 | Status | Task |
 |:---:|---|
 | 🟢 | Airframe design and 3D printing |
-| 🟢 | Power distribution board: design and PCB manufacturing |
-| 🟠 | Airframe assembly: printed parts currently half bonded |
-| 🟠 | Power distribution board: component soldering and electrical testing |
-| 🟠 | Flight controller and control laws (PID, control-surface mixing matrices) |
-| 🟠 | Target detection on RDK X5 and ROS 2 integration |
+| 🟢 | Power distribution board: design, PCB manufacturing, soldering and electrical testing |
+| 🟢 | Flight controller and control laws (PID, control-surface mixing matrices) |
+| 🟢 | Autonomous guidance on RDK X5: waypoint mission planning and ROS 2 integration |
 | ⚪ | Final assembly and first flight |
 
 ## Tools and Technologies
 
-Fusion 360 · 3D printing · KiCad · ESP32-S3 · C/C++ · Python · ROS 2 · YOLO · RDK X5
+Fusion 360 · 3D printing · KiCad · ESP32-S3 · C/C++ · Python · ROS 2 · RDK X5
 
 ## Author
 
