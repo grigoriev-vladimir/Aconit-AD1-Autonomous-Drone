@@ -62,5 +62,5 @@ the safe operating range of its components.
 
 The flight controller is an ESP32-S3 based board with inertial measurement unit,
 barometer and radio link, also designed in KiCad.
-The board has been soldered and is currently being brought up (serial communication with the PC).
-It has not been tested under load yet.
+The board has been soldered and successfully tested: serial communication with the PC
+is working and all functions have been verified.
