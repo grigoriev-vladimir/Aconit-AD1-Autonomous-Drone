@@ -35,7 +35,9 @@ Separating power and control on two boards was a deliberate design choice:
 
 Board after soldering:
 
-<img src="https://github.com/user-attachments/assets/49e93b18-4c87-483d-9478-3daef32b1383" alt="PDB top view" width="330">
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/49e93b18-4c87-483d-9478-3daef32b1383" alt="PDB top view" width="330">
+</p>
 
 Designed in KiCad, manufactured and soldered in-house. All output rails were verified.
 The PDB is the only board tested under full load so far: ~70 A under 24 V for 3 minutes.
@@ -49,7 +51,9 @@ and there is no risk of burning the board. The wire is almost 1 cm thick.
 
 Thermal imaging of the board under full load:
 
-<img src="https://github.com/user-attachments/assets/ed0127ba-dd81-48a8-943d-173edd094435" alt="Thermal imaging of the PDB under full load" width="380">
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ed0127ba-dd81-48a8-943d-173edd094435" alt="Thermal imaging of the PDB under full load" width="380">
+</p>
 
 The board reached **50 °C** after 3 minutes at ~70 A, which stays within
 the safe operating range of its components.
