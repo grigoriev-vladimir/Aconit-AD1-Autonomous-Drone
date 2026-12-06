@@ -1,7 +1,7 @@
 # Electronics – Aconit AD-1
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8266c071-f3d9-4892-bfb1-ad158c9407ed" alt="Both boards side by side" width="550">
+<img width="1026" height="967" alt="boards_together" src="https://github.com/user-attachments/assets/31dc561e-8582-4bdb-9445-1626b5e32d48" />
 </p>
 <p align="center"><i>Power distribution board and flight controller side by side.</i></p>
 
