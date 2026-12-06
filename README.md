@@ -1,7 +1,7 @@
 # Aconit AD-1 – Autonomous Flying-Wing Drone
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/56a29e9d-9187-46d5-bf79-1e52fbd4dcd0" alt="Aconit AD-1" width="700">
+<img width="1951" height="806" alt="Aconit_AD-1_Autonomous_Drone" src="https://github.com/user-attachments/assets/7b37d9e7-9c3f-4655-879a-9456da7c2a9c" />
 </p>
 <p align="center"><i>Airframe during assembly – printed sections currently being bonded.</i></p>
 
