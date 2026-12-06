@@ -1,10 +1,9 @@
-
 # Electronics – Aconit AD-1
 
 <p align="center">
-  <img src="images/electronics/boards_together.jpg" alt="PDB and flight controller side by side" width="700">
+<img width="1126" height="2000" alt="boards_together" src="https://github.com/user-attachments/assets/7680f0e2-6fa8-4e20-b6cc-917e430a6606" />
 </p>
-<p align="center"><i>Power distribution board (left) and flight controller (right).</i></p>
+<p align="center"><i>Power distribution board and flight controller side by side.</i></p>
 
 ## Why two boards?
 
@@ -34,26 +33,30 @@ Separating power and control on two boards was a deliberate design choice:
 
 ## Power Distribution Board (PDB)
 
-![PDB – top view](images/electronics/pdb_top.jpg)
-![PDB – soldered board](images/electronics/pdb_soldered.jpg)
+<img width="1126" height="2000" alt="pdb_top" src="https://github.com/user-attachments/assets/4040ab67-590d-4754-baff-12f5a3a205b7" />
 
 Designed in KiCad, manufactured and soldered in-house. All output rails were verified.
 The PDB is the only board tested under full load so far: ~70 A under 24 V for 3 minutes.
+
+To handle the high motor current, a thick AWG wire was soldered on the bottom side of the board
+between the battery ground and the motor ground. This gives the return current a direct path
+that bypasses the board's copper traces, so the high current never flows through the PCB itself
+and there is no risk of burning the board. The wire is almost 1 cm thick.
 
 ### Thermal test
 
 To check how the board behaves under load, a thermal camera was used
 to monitor its temperature during the full-power test.
 
-![Thermal imaging of the PDB under full load](images/electronics/pdb_thermal.jpg)
+<img width="1080" height="1213" alt="pdb_thermal" src="https://github.com/user-attachments/assets/6f1956c4-2f12-456c-b27c-7cd6a428738a" />
+
 
 The board reached **50 °C** after 3 minutes at ~70 A, which stays within
 the safe operating range of its components.
 
 ## Flight Controller (PCB)
 
-![PCB – flight controller](images/electronics/pcb_flight_controller.jpg)
-
-ESP32-S3 based board with IMU, barometer and radio link, also designed in KiCad.
+The flight controller is an ESP32-S3 based board with inertial measurement unit,
+barometer and radio link, also designed in KiCad.
 The board has been soldered and is currently being brought up (serial communication with the PC).
 It has not been tested under load yet.
