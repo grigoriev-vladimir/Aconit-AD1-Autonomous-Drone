@@ -41,7 +41,7 @@ and the drone follows it without any manual piloting.
 | 🟢 | Airframe design and 3D printing |
 | 🟢 | Power distribution board: design, PCB manufacturing, soldering and electrical testing |
 | 🟢 | Flight controller and control laws (PID, control-surface mixing matrices) |
-| 🟢 | Autonomous guidance on RDK X5: waypoint mission planning and ROS 2 integration |
+| 🟠 | Autonomous guidance on RDK X5: waypoint mission planning and ROS 2 integration |
 | ⚪ | Final assembly and first flight |
 
 ## Tools and Technologies
